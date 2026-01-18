@@ -75,10 +75,10 @@ flatten (x `Union` _)  = flatten x
 flatten other          = other
 
 -- Pontuação
-punctuat e :: Doc -> [Doc] -> [Doc]
-punctuat e p []     = []
-punctuat e p [d]    = [d]
-punctuat e p (d:ds) = (d <> p) : punctuate p ds
+punctuate :: Doc -> [Doc] -> [Doc]
+punctuate p []     = []
+punctuate p [d]    = [d]
+punctuate p (d:ds) = (d <> p) : punctuate p ds
 
 -- Renderização compacta
 compact :: Doc -> String

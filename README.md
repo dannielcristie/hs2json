@@ -2,6 +2,8 @@
 
 ## Nome do Aluno: Danniel Cristie
 
+## Demonstração em Vídeo
+Assista à explicação e demonstração do projeto aqui: [Haskell - Biblioteca JSON (hs2json) - Explicação e Demo](https://youtu.be/lEO2D2MLMO)
 
 ## Descrição
 
